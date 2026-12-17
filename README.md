@@ -1,3 +1,5 @@
+![Sai Prathyusha Danthuluri — DevOps Engineer, from manual checks to automation and AI](assets/banner.png)
+
 # Hi, I'm Sai Prathyusha Danthuluri 👋
 
 **DevOps Engineer · Ex-Virtusa (CitiBank payments) · AWS Certified DevOps Engineer – Professional · Kubernetes, Terraform, CI/CD · Building AI/ML for banking systems**
