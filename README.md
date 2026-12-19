@@ -59,7 +59,7 @@ Right now I'm doing my Master's in Applied Computing at Wilfrid Laurier, where I
 
 ## Connect
 
-- Portfolio: https://www.artfolio.tech/prathyusha
+- Portfolio: https://spd-778.github.io/
 - LinkedIn: https://www.linkedin.com/in/sai-prathyusha-danthuluri-15182b20b/
 - GitHub: https://github.com/spd-778
 
