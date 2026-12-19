@@ -1,4 +1,4 @@
-![Sai Prathyusha Danthuluri — DevOps Engineer, from manual checks to automation and AI](assets/banner.png)
+![Sai Prathyusha Danthuluri — DevOps Engineer, from manual checks to automation and AI](assets/profile-banner-portfolio-github-io.png)
 
 # Hi, I'm Sai Prathyusha Danthuluri 👋
 
